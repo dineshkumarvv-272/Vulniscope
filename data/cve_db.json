@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "source": "VulniScope Curated Local CVE Dataset (NVD-aligned reference entries)",
+    "note": "Version matching is an indicator of potential vulnerability and does not prove exploitability without configuration and patch verification."
+  },
+  "cves": [
+    {
+      "software": "apache",
+      "aliases": ["apache http server", "httpd"],
+      "cve_id": "CVE-2021-41773",
+      "affected_versions": ["2.4.49"],
+      "description": "A flaw in path normalization in Apache HTTP Server 2.4.49 could allow mapping URLs outside expected document root directories when misconfigured.",
+      "cvss_score": 7.5,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773"
+    },
+    {
+      "software": "apache",
+      "aliases": ["apache http server", "httpd"],
+      "cve_id": "CVE-2021-42013",
+      "affected_versions": ["2.4.49", "2.4.50"],
+      "description": "Incomplete fix for CVE-2021-41773 in Apache HTTP Server 2.4.49 and 2.4.50 allowing path traversal if directories outside document root lack 'require all denied'.",
+      "cvss_score": 9.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42013"
+    },
+    {
+      "software": "apache",
+      "aliases": ["apache http server", "httpd"],
+      "cve_id": "CVE-2023-25690",
+      "version_lt": "2.4.56",
+      "version_gte": "2.4.0",
+      "description": "HTTP request splitting vulnerability in mod_proxy configurations on Apache HTTP Server 2.4.0 through 2.4.55 when using RewriteRule or ProxyPassMatch.",
+      "cvss_score": 9.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25690"
+    },
+    {
+      "software": "apache",
+      "aliases": ["apache http server", "httpd"],
+      "cve_id": "CVE-2024-38476",
+      "version_lt": "2.4.60",
+      "version_gte": "2.4.0",
+      "description": "Potential vulnerability in backend application output handling in mod_proxy in Apache HTTP Server 2.4.59 and earlier.",
+      "cvss_score": 9.1,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38476"
+    },
+    {
+      "software": "nginx",
+      "aliases": ["openresty"],
+      "cve_id": "CVE-2021-23017",
+      "version_lt": "1.21.0",
+      "version_gte": "0.6.18",
+      "description": "1-byte memory overwrite in nginx DNS resolver when 'resolver' directive is configured, potentially leading to crash or arbitrary code execution.",
+      "cvss_score": 7.7,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23017"
+    },
+    {
+      "software": "nginx",
+      "aliases": ["openresty"],
+      "cve_id": "CVE-2022-41741",
+      "version_lt": "1.23.2",
+      "version_gte": "1.1.3",
+      "description": "Memory corruption vulnerability in the ngx_http_mp4_module of nginx prior to 1.23.2 / 1.22.1 when processing specially crafted mp4 files.",
+      "cvss_score": 7.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41741"
+    },
+    {
+      "software": "nginx",
+      "aliases": ["openresty"],
+      "cve_id": "CVE-2024-7347",
+      "version_lt": "1.27.1",
+      "version_gte": "1.5.13",
+      "description": "Potential worker process crash in ngx_http_mp4_module in nginx prior to 1.27.1 / 1.26.2 when handling crafted mp4 files.",
+      "cvss_score": 5.3,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-7347"
+    },
+    {
+      "software": "php",
+      "aliases": [],
+      "cve_id": "CVE-2019-11043",
+      "version_lt": "7.3.11",
+      "version_gte": "7.1.0",
+      "description": "Underflow in env_path_info in PHP-FPM paired with specific nginx fastcgi_split_path_info configurations.",
+      "cvss_score": 9.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11043"
+    },
+    {
+      "software": "php",
+      "aliases": [],
+      "cve_id": "CVE-2024-4577",
+      "version_lt": "8.3.8",
+      "version_gte": "8.0.0",
+      "description": "Argument injection vulnerability in PHP CGI on Windows due to Best-Fit character mapping when using certain system locales.",
+      "cvss_score": 9.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4577"
+    },
+    {
+      "software": "php",
+      "aliases": [],
+      "cve_id": "CVE-2023-3824",
+      "version_lt": "8.2.8",
+      "version_gte": "7.4.0",
+      "description": "Buffer overflow in PHAR reading functions in PHP prior to 8.0.30, 8.1.22, and 8.2.8.",
+      "cvss_score": 9.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3824"
+    },
+    {
+      "software": "openssl",
+      "aliases": [],
+      "cve_id": "CVE-2022-3602",
+      "version_lt": "3.0.7",
+      "version_gte": "3.0.0",
+      "description": "Buffer overrun during X.509 certificate verification in OpenSSL 3.0.0 through 3.0.6.",
+      "cvss_score": 7.5,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3602"
+    },
+    {
+      "software": "openssl",
+      "aliases": [],
+      "cve_id": "CVE-2023-0286",
+      "version_lt": "1.1.1t",
+      "version_gte": "1.0.2",
+      "description": "Type confusion vulnerability in X.400 address processing inside an X.509 GeneralName.",
+      "cvss_score": 7.4,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0286"
+    },
+    {
+      "software": "apache-tomcat",
+      "aliases": ["tomcat"],
+      "cve_id": "CVE-2020-1938",
+      "version_lt": "9.0.31",
+      "version_gte": "7.0.0",
+      "description": "Ghostcat vulnerability in Apache Tomcat AJP connector allowing unauthorized file read or inclusion when AJP is exposed.",
+      "cvss_score": 9.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2020-1938"
+    },
+    {
+      "software": "microsoft-iis",
+      "aliases": ["iis"],
+      "cve_id": "CVE-2017-7269",
+      "affected_versions": ["6.0"],
+      "description": "Buffer overflow in WebDAV ScStoragePathFromUrl function in Microsoft IIS 6.0.",
+      "cvss_score": 9.8,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7269"
+    },
+    {
+      "software": "werkzeug",
+      "aliases": [],
+      "cve_id": "CVE-2024-34069",
+      "version_lt": "3.0.3",
+      "version_gte": "0.1.0",
+      "description": "Insufficient host check in Werkzeug debugger when debugger PIN is bypassed or exposed.",
+      "cvss_score": 7.5,
+      "reference_url": "https://nvd.nist.gov/vuln/detail/CVE-2024-34069"
+    }
+  ]
+}
